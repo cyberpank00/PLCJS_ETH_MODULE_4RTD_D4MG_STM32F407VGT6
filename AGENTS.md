@@ -55,6 +55,9 @@ observable it was exercised against hardware.
 of which carry hand edits outside `USER CODE` guards (notably
 `LWIP/Target/ethernetif.c` and `lwipopts.h`). Diff carefully afterwards.
 
+The `.ioc` mirrors the board GPIO, idle levels and SPI1 pins. SPI1 is owned by
+the register-level driver: do not add a generated `MX_SPI1_Init()` call.
+
 ## Module map (`Application/`)
 
 | Module | Responsibility |
